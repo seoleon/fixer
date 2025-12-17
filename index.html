@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manual de buenas prácticas para la preparación del soporte y compactación en operaciones de bacheo con asfalto en frío. Guía técnica para ingenieros civiles y mantenimiento.">
+    <meta name="author" content="Ingeniería de Mantenimiento Vial">
+    <title>Manual Técnico: Preparación del Soporte y Compactación en Bacheo | Documentación v2.4</title>
+    <style>
+        :root {
+            --fg-color: #24292e;
+            --bg-color: #ffffff;
+            --link-color: #0366d6;
+            --border-color: #e1e4e8;
+            --header-bg: #f6f8fa;
+            --code-bg: #f6f8fa;
+            --sidebar-width: 280px;
+            --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            color: var(--fg-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            width: var(--sidebar-width);
+            background-color: var(--header-bg);
+            border-right: 1px solid var(--border-color);
+            position: fixed;
+            height: 100%;
+            overflow-y: auto;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .sidebar h3 {
+            font-size: 0.9em;
+            text-transform: uppercase;
+            color: #586069;
+            margin-bottom: 10px;
+            margin-top: 20px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 8px;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: var(--fg-color);
+            font-size: 0.95em;
+        }
+
+        .sidebar a:hover {
+            color: var(--link-color);
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: var(--sidebar-width);
+            padding: 40px 60px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        /* Typography */
+        h1 {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.3em;
+            font-size: 2.2em;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.3em;
+            margin-top: 50px;
+            font-size: 1.7em;
+        }
+
+        h3 {
+            margin-top: 35px;
+            font-size: 1.4em;
+        }
+
+        p {
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+
+        /* Technical Blocks */
+        .note {
+            background-color: #f1f8ff;
+            border-left: 5px solid var(--link-color);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 3px;
+        }
+
+        .warning {
+            background-color: #fff5b1;
+            border-left: 5px solid #f9c513;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 3px;
+        }
+
+        code {
+            background-color: rgba(27,31,35,0.05);
+            padding: 0.2em 0.4em;
+            border-radius: 3px;
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+            font-size: 85%;
+        }
+
+        .technical-spec {
+            background-color: #24292e;
+            color: #fff;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th {
+            background-color: var(--header-bg);
+            font-weight: 600;
+        }
+
+        /* Footer / NAP */
+        .footer-nap {
+            margin-top: 80px;
+            padding-top: 30px;
+            border-top: 2px solid var(--border-color);
+            color: #586069;
+            font-size: 0.9em;
+        }
+
+        .nap-card {
+            background-color: #f6f8fa;
+            border: 1px solid #e1e4e8;
+            padding: 20px;
+            border-radius: 6px;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .sidebar { display: none; }
+            .main-content { margin-left: 0; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="sidebar">
+    <h3>Documentación Técnica</h3>
+    <ul>
+        <li><a href="#intro">1. Introducción</a></li>
+        <li><a href="#patologia">2. Patología del Bache</a></li>
+        <li><a href="#soporte">3. Preparación del Soporte</a></li>
+        <li><a href="#geometria">3.1. Geometría y Cajeado</a></li>
+        <li><a href="#limpieza">3.2. Limpieza y Descontaminación</a></li>
+        <li><a href="#imprimacion">3.3. Riego de Liga (Tack Coat)</a></li>
+        <li><a href="#aplicacion">4. Aplicación del Material</a></li>
+        <li><a href="#compactacion">5. Teoría de la Compactación</a></li>
+        <li><a href="#equipos">5.1. Equipos y Métodos</a></li>
+        <li><a href="#errores">6. Errores Críticos</a></li>
+        <li><a href="#recursos">7. Recursos y Proveedores</a></li>
+    </ul>
+</nav>
+
+<main class="main-content">
+    
+    <header>
+        <h1>Buenas Prácticas: Preparación del Soporte y Compactación en Bacheo</h1>
+        <p><strong>Revisión:</strong> 2.4 | <strong>Departamento:</strong> Ingeniería Civil | <strong>Estado:</strong> Vigente</p>
+    </header>
+
+    <section id="intro">
+        <p>El bacheo (reparación puntual de pavimentos) es la actividad de conservación vial más frecuente y, paradójicamente, la peor ejecutada. Estudios de ingeniería forense indican que más del <strong>60% de las reparaciones fallan prematuramente</strong> (en menos de 6 meses) no por la calidad del material bituminoso, sino por deficiencias críticas en la preparación del sustrato y en la transferencia de energía durante la compactación.</p>
+        <p>Este documento técnico establece los protocolos estándar para maximizar la vida útil de las reparaciones con mezclas asfálticas en frío, basándose en principios de mecánica de suelos y reología de polímeros.</p>
+    </section>
+
+    <section id="patologia">
+        <h2>2. Patología del Bache: Entendiendo el Fallo</h2>
+        <p>Antes de intervenir, es imperativo diagnosticar el origen del deterioro. Un bache no es un evento aislado; es el síntoma final de un fallo estructural o superficial.</p>
+        <ul>
+            <li><strong>Fallo por Fatiga (Piel de Cocodrilo):</strong> Causado por cargas repetitivas que exceden la capacidad portante de la base. Si no se sanea la base, el bache reaparecerá.</li>
+            <li><strong>Fallo por Desprendimiento (Raveling):</strong> Pérdida de áridos superficiales debido a la oxidación del betún o segregación de la mezcla.</li>
+            <li><strong>Fallo Hidrológico:</strong> Infiltración de agua que debilita la sub-base mediante presión de poros.</li>
+        </ul>
+        <div class="warning">
+            <strong>Advertencia Técnica:</strong> Aplicar asfalto sobre un bache lleno de agua o barro es una pérdida total de recursos. La presión hidrostática generada por el tráfico expulsará el parche en menos de 48 horas (Efecto de Bombeo).
+        </div>
+    </section>
+
+    <section id="soporte">
+        <h2>3. Preparación del Soporte: El 80% del Éxito</h2>
+        <p>La adhesión entre el material de reparación y el pavimento existente es puramente mecánica y química. Sin una interfaz adecuada, la reparación actúa como un "tapón" suelto en lugar de una restauración estructural.</p>
+
+        <h3 id="geometria">3.1. Geometría y Cajeado (Squaring the Hole)</h3>
+        <p>El error más común es rellenar el bache con su forma original redondeada o cónica. Los bordes en bisel (forma de "V") promueven el desplazamiento del material hacia afuera cuando una rueda lo comprime.</p>
+        <p><strong>Protocolo de Cajeado:</strong></p>
+        <ol>
+            <li>Utilice una cortadora de disco o un martillo neumático para recortar el perímetro del bache.</li>
+            <li>La geometría final debe ser rectangular o cuadrada.</li>
+            <li>Las paredes verticales deben tener un ángulo de 90° respecto al fondo. Esto confina el material y convierte las fuerzas de cizallamiento vertical en compresión pura.</li>
+        </ol>
+
+        <h3 id="limpieza">3.2. Limpieza y Descontaminación</h3>
+        <p>El polvo actúa como un separador de capas (similar a la harina en un molde de repostería). Si el betún toca polvo en lugar de piedra, la adhesión es nula.</p>
+        <p><strong>Pasos obligatorios:</strong></p>
+        <ul>
+            <li><strong>Eliminación de gruesos:</strong> Retire piedras sueltas y restos de pavimento fracturado con pala o pico.</li>
+            <li><strong>Eliminación de finos:</strong> Barra enérgicamente con cepillo de cerdas duras.</li>
+            <li><strong>Soplado (Recomendado):</strong> El uso de aire comprimido es el método más eficaz para extraer el polvo de las micro-fisuras del sustrato.</li>
+            <li><strong>Secado:</strong> Aunque algunos asfaltos en frío modernos toleran cierta humedad, la presencia de agua estancada es inaceptable. Seque con soplete o deje airear.</li>
+        </ul>
+
+        <h3 id="imprimacion">3.3. Riego de Liga (Tack Coat)</h3>
+        <p>El riego de liga es una emulsión bituminosa de baja viscosidad que actúa como pegamento. En asfaltos calientes es mandatorio. En asfaltos en frío de alto rendimiento, su necesidad depende de la formulación.</p>
+        <div class="note">
+            <strong>Nota sobre Materiales Modernos:</strong> Ciertos aglomerados reactivos contienen un exceso de ligante polimérico diseñado para "auto-imprimar" el fondo. Sin embargo, en superficies muy viejas o polvorientas, aplicar una emulsión catiónica (tipo ECR-1) en las paredes verticales mejora la estanqueidad perimetral.
+        </div>
+    </section>
+
+    <section id="aplicacion">
+        <h2>4. Aplicación del Material y Estratificación</h2>
+        <p>La colocación del asfalto debe seguir una metodología estricta para evitar la segregación granulométrica y garantizar una densidad uniforme.</p>
+
+        <h3>El Fenómeno del "Colchón" (Mattress Effect)</h3>
+        <p>Si se vierte una capa de asfalto de 15 cm de espesor de una sola vez, la energía de compactación solo densificará los 3-4 cm superiores. La parte inferior quedará suelta ("esponjosa"). Con el tráfico, esta base suelta se consolidará, provocando una depresión (hundimiento) en la superficie del parche.</p>
+        
+        <p><strong>Regla de las Capas:</strong></p>
+        <ul>
+            <li>Espesor máximo por capa compactada: <strong>4 a 5 cm</strong>.</li>
+            <li>Si el bache tiene 10 cm de profundidad, aplique dos capas de 5 cm, compactando cada una individualmente.</li>
+        </ul>
+
+        <p><strong>Sobrellenado (Crowning):</strong></p>
+        <p>El asfalto en frío reduce su volumen entre un 20% y un 25% tras la compactación. Siempre deje el material sobresaliendo aproximadamente 2 cm por encima del nivel del suelo antes de compactar.</p>
+    </section>
+
+    <section id="compactacion">
+        <h2>5. Teoría de la Compactación</h2>
+        <p>La compactación es el proceso de reordenar los áridos para reducir el volumen de vacíos (aire) y aumentar la fricción interna (trabazón). Sin compactación, no hay resistencia mecánica ni impermeabilidad.</p>
+
+        <h3 id="equipos">5.1. Equipos y Métodos</h3>
+        <p>La elección del equipo depende del tamaño de la reparación:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Equipo</th>
+                    <th>Energía de Impacto</th>
+                    <th>Uso Recomendado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Pisón Manual</strong></td>
+                    <td>Baja (Estática/Impacto Humano)</td>
+                    <td>Baches pequeños (< 0.5 m²), áreas inaccesibles.</td>
+                </tr>
+                <tr>
+                    <td><strong>Bandeja Vibrante</strong></td>
+                    <td>Media/Alta (Dinámica)</td>
+                    <td>La opción estándar. Ideal para parches de 1 a 5 m².</td>
+                </tr>
+                <tr>
+                    <td><strong>Rodillo de Lanza</strong></td>
+                    <td>Muy Alta (Estática + Vibración)</td>
+                    <td>Zanjas largas, parches grandes.</td>
+                </tr>
+                <tr>
+                    <td><strong>Compactación Rodada</strong></td>
+                    <td>Variable (Neumático)</td>
+                    <td>Emergencias. Usar el camión de la cuadrilla (presión de contacto alta).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Patrón de Compactación</h3>
+        <p>Nunca compacte el centro del bache primero. Esto desplaza el material hacia los bordes, debilitando la unión perimetral.</p>
+        <ol>
+            <li><strong>Inicio:</strong> Comience compactando los bordes (perímetro), solapando 15 cm sobre el pavimento antiguo y 15 cm sobre el parche.</li>
+            <li><strong>Avance:</strong> Avance progresivamente hacia el centro del parche en espiral o bandas paralelas.</li>
+            <li><strong>Finalización:</strong> Verifique que la superficie esté nivelada con el pavimento circundante. Un parche hundido acumulará agua; un parche elevado sufrirá el impacto de las cuchillas quitanieves o causará molestias al tráfico.</li>
+        </ol>
+    </section>
+
+    <section id="errores">
+        <h2>6. Errores Críticos (Lista de Verificación)</h2>
+        <div class="technical-spec">
+[FALLO CRÍTICO 01] Aplicación sobre sustrato húmedo no compatible.
+-> Consecuencia: Decapado inmediato (stripping) del ligante.
+
+[FALLO CRÍTICO 02] Falta de confinamiento lateral (bordes en bisel).
+-> Consecuencia: Extrusión del material bajo carga dinámica.
+
+[FALLO CRÍTICO 03] Compactación insuficiente.
+-> Consecuencia: Alta permeabilidad -> Entrada de agua -> Fallo por helacidad.
+
+[FALLO CRÍTICO 04] Uso de asfalto degradado (viejo o mal almacenado).
+-> Consecuencia: El ligante oxidado es quebradizo y se desgrana (raveling).
+        </div>
+    </section>
+
+    <section id="recursos">
+        <h2>7. Recursos y Proveedores Técnicos</h2>
+        <p>La implementación de estas buenas prácticas requiere materiales que cumplan con especificaciones técnicas rigurosas (granulometría controlada, polímeros elastómeros, curva de curado predecible). El uso de "mezclas caseras" o materiales sin ficha técnica compromete la responsabilidad civil del gestor de la infraestructura.</p>
+
+        <p>Para aplicaciones profesionales que requieren durabilidad garantizada y cumplimiento normativo, se recomienda consultar las fichas técnicas y soluciones de aglomerado asfáltico de alto módulo disponibles en proveedores especializados como <a href="https://fixer.es/">Fixer</a>. Su tecnología de emulsiones modificadas permite una mayor tolerancia a errores de aplicación y condiciones climáticas adversas.</p>
+    </section>
+
+    <footer class="footer-nap">
+        <p>Documento generado para fines de estandarización interna de procesos de mantenimiento.</p>
+        
+        <div class="nap-card" itemscope itemtype="https://schema.org/LocalBusiness">
+            <h4 itemprop="name" style="margin-top:0;">Asfalto en Frío, S.L. - FIXER</h4>
+            <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <span itemprop="streetAddress">Ctra. Navalón, 8</span><br>
+                <span itemprop="postalCode">46640</span>
+                <span itemprop="addressLocality">Mogente/Moixent</span>,
+                <span itemprop="addressRegion">Valencia</span>
+            </div>
+            <div style="margin-top:10px;">
+                <strong>Teléfono:</strong> <span itemprop="telephone">962 97 66 30</span>
+            </div>
+        </div>
+        
+        <p style="font-size: 0.8em; margin-top: 20px;">&copy; 2025 Manual de Ingeniería Civil. Distribuido bajo licencia técnica abierta.</p>
+    </footer>
+
+</main>
+
+</body>
+</html>
